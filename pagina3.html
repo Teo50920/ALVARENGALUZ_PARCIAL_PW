@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Blog Profesional - Lionel Messi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="logo">Messi<span>Fan</span></div>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="pagina1.html">Perfil</a>
+    <a href="pagina2.html">Galería</a>
+    <a href="pagina3.html">Blog</a>
+    <a href="extra1.html">Cronología</a>
+    <a href="extra2.html">Estadísticas</a>
+  </nav>
+</header>
+
+<main class="container blog-page">
+  <h2>Pasos de su carrera</h2>
+
+  <article class="post">
+    <div class="img-box">
+      <img src="https://www.newsweek.com.ar/wp-content/uploads/2023/06/WhatsApp-Image-2023-06-06-at-17.40.38.jpeg" alt="Inicios">
+    </div>
+    <h3>Inicios y formación</h3>
+    <p>Lionel Messi comenzó su carrera en Rosario... A los 13 años viajó a Barcelona para unirse a La Masía.</p>
+    <a class="leer-mas" href="https://es.wikipedia.org/wiki/Lionel_Messi" target="_blank">Leer más</a>
+  </article>
+
+  <article class="post">
+    <div class="img-box">
+      <img src="https://lavozdeibiza.com/wp-content/uploads/2025/02/Messi-en-el-Barcelona.png" alt="Barcelona">
+    </div>
+    <h3>Etapa en Barcelona</h3>
+    <p>Messi se convirtió en el corazón del FC Barcelona, donde ganó múltiples Champions League y Balones de Oro.</p>
+    <a class="leer-mas" href="https://www.fcbarcelona.com/" target="_blank">Leer más</a>
+  </article>
+
+  <article class="post">
+    <div class="img-box">
+      <img src="https://elpopular.cronosmedia.glr.pe/original/2021/08/10/61129b50f0f9b503590937a2.jpg" alt="Trayectoria reciente">
+    </div>
+    <h3>Trayectoria reciente</h3>
+    <p>Tras su salida del Barcelona, Messi continuó demostrando su nivel en el Paris Saint-Germain.</p>
+    <a class="leer-mas" href="https://www.fifa.com/" target="_blank">Leer más</a>
+  </article>
+
+  <article class="post">
+    <div class="img-box">
+      <img src="https://statics.forbesargentina.com/2021/07/crop/60ea7296b03d0__822x822.jpg" alt="Selección Argentina">
+    </div>
+    <h3>Liderazgo en la Selección Argentina</h3>
+    <p>Messi se transformó en un líder completo dentro de la Selección, demostrando madurez y compromiso.</p>
+    <a class="leer-mas" href="https://www.conmebol.com/" target="_blank">Leer más</a>
+  </article>
+
+  <article class="post">
+    <div class="img-box">
+      <img src="https://diarionucleo.com/media/news/la-consagracion-argentina-4-4a7cdc.jpg" alt="Mundial Qatar 2022">
+    </div>
+    <h3>Mundial Qatar 2022</h3>
+    <p>Messi brilló en cada partido, anotó, asistió y se convirtió en el motor emocional del equipo.</p>
+    <a class="leer-mas" href="https://www.fifa.com/fifaplus/es/tournaments/mens/worldcup/qatar2022" target="_blank">Leer más</a>
+  </article>
+
+  <article class="post">
+    <div class="img-box">
+      <img src="https://cdn.futbolperuano.com/sdi/2023/09/08/lionel-messi-el-titulo-mundial-ya-paso-hay-que-mirar-hacia-adelante-1185848.jpg" alt="Actualidad y legado">
+    </div>
+    <h3>Actualidad y legado</h3>
+    <p>Hoy en día, Messi continúa influyendo dentro y fuera del campo con proyectos solidarios y campañas sociales.</p>
+    <a class="leer-mas" href="https://www.marca.com/personajes/leo-messi.html" target="_blank">Leer más</a>
+  </article>
+</main>
+
+<footer class="footer">
+  <hr>
+  <p><strong>Autor:</strong> Luz Jazmín Alvarenga</p>
+  <p><strong>Fecha:</strong> 13/11/2025</p>
+</footer>
+
+<!-- Script para animación de scroll -->
+<script>
+  const posts = document.querySelectorAll('.post');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.animation = "slideUp 1s ease forwards";
+      }
+    });
+  }, { threshold: 0.2 });
+
+  posts.forEach(post => observer.observe(post));
+</script>
+
+</body>
+</html>
